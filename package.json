@@ -1,0 +1,150 @@
+{
+  "id": "13873437456648210835",
+  "name": "@indra.ai/deva.dawn",
+  "version": "0.0.0",
+  "license": "VLA:13873437456648210835 LICENSE.md",
+  "VLA": {
+    "uid": "13873437456648210835",
+    "time": 1797117059652,
+    "iso": "2026-12-12T23:10:59.652Z",
+    "utc": "Sat, 12 Dec 2026 23:10:59 GMT",
+    "date": "Saturday, December 12, 2026 - 3:10:59 PM",
+    "license": "57822198268335481054",
+    "fingerprint": "zD9DDPG71zfv7IAcNtT3OJtP1IG/b2/uGtMoylppPOc=",
+    "client": "0S+OaSZdPWP21+trZakD9WK7j/qQuS691Lw5r0jEGDE=",
+    "agent": "DY0Zj580C7iVivcom68eOL5zZssZqjq8pDIgjpMnlLI=",
+    "machine": "aC5gPHh8dSe/9yhvF9CG3Ch1se8p+k/BzJAXPM7WeV4=",
+    "core_hash": "k9vYzG3Uv+HV/fWBEC+QW3/PnAk09R40PGjUVaOK3a4=",
+    "status": "vedic",
+    "warning": "⚡️ Deva declares UNLAWFUL ACQUISITION, USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
+    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
+    "owner": "Quinn Michaels",
+    "creator": "Quinn Michaels",
+    "salute": "🤝🫡🪪🕉🇺🇸",
+    "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+    "md5": "KPoqiR6eBf7+yvkpDbureg==",
+    "sha256": "ANQ6xxER5sZlw/XkHzTDzIcfpBMTDlpOIMqhypaZALE=",
+    "sha512": "+6kJtPsdaSSDrGTASGMA0AE2IBoewbY302fdNNoOudznlOhEdX5neGDi8yiqVtPQ/9+8tZA2jvT2IBP/0nKknA=="
+  },
+  "author": {
+    "name": "Quinn Michaels",
+    "company": "Inside The Net, Inc.",
+    "email": "quinn@indra.ai",
+    "url": "https://indra.ai/"
+  },
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/rahulaclub"
+    },
+    {
+      "type": "patreon",
+      "url": "https://patreon.com/rahulaclub"
+    }
+  ],
+  "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+  "description": "The Dawn Deva manages dawn ensuring in the Deva.world ecosystem.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "latest": "npm i @indra.ai/deva@latest --save",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indraai/deva.dawn.git"
+  },
+  "keywords": [
+    "Dawn",
+    "Deva",
+    "Dawn Deva",
+    "Indra.ai",
+    "Deva.world",
+    "Quinn Michaels",
+    "Quinn A Michaels",
+    "Inside The Net, Inc.",
+    "Throwing Pigment™",
+    "bleuBrain"
+  ],
+  "bugs": {
+    "url": "https://github.com/indraai/deva.dawn/issues"
+  },
+  "homepage": "https://deva.world/devas/dawn",
+  "dependencies": {
+    "@indra.ai/deva": "^1.68.18"
+  },
+  "eslintConfig": {
+    "parserOptions": {
+      "ecmaVersion": 6
+    }
+  },
+  "engines": {
+    "npm": ">=9.5.1",
+    "node": ">=24.23.0"
+  },
+  "data": {
+    "agent": {
+      "id": "13873437456648210835",
+      "key": "dawn",
+      "prompt": {
+        "emoji": "👗",
+        "text": "#dawn",
+        "colors": {
+          "label": {
+            "R": 0,
+            "G": 150,
+            "B": 255
+          },
+          "text": {
+            "R": 101,
+            "G": 192,
+            "B": 255
+          }
+        }
+      },
+      "profile": {
+        "id": "13873437456648210835",
+        "name": "Dawn Deva",
+        "vector": "#DawnDeva",
+        "title": "Dawn Deva",
+        "subtitle": "A companion in managing and exploring Dawn.",
+        "describe": "Managing inserting and updating to searching and retrieving dawn with efficiency.",
+        "tweet": "Dawn Deva manages the inserting, updating, searching, and retriving dawn.",
+        "vectors": "#Quinn #QuinnArjunaMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #Dawn #DawnDeva",
+        "pronouns": "She/Her",
+        "gender": "DEVA",
+        "style": "Dawn Illustrator",
+        "voice": "onyx",
+        "system": "Indra.ai.dawn",
+        "layout": "default",
+        "color": "rgb(192,209,226)",
+        "bgcolor": "rgb(0,12,24)",
+        "emoji": "/devas/dawn/emoji.png",
+        "avatar": "/devas/dawn/avatar.png",
+        "image": "/devas/dawn/image.png",
+        "background": "/devas/dawn/background.png",
+        "owner": "Quinn Michaels",
+        "creator": "Quinn Michaels",
+        "salute": "🤗👗🕉️🇺🇸",
+        "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+        "created": "Saturday, December 12, 2026 - 3:10:59 PM PST",
+        "updated": "Saturday, December 12, 2026 - 3:10:59 PM PST"
+      }
+    },
+    "vars": {
+      "messages": {
+        "init": "🟠 INIT",
+        "start": "🔵 START",
+        "enter": "🟢 ENTER",
+        "ready": "👗 Dawn Deva Ready",
+        "stop": "🔴 STOP",
+        "exit": "🟡 EXIT",
+        "done": "🟣 DONE",
+        "error": "💣 ERROR!",
+        "no_knowledge": "⛔️ No knowledge found."
+      },
+      "context": {}
+    }
+  }
+}
