@@ -10,9 +10,6 @@ import Deva from '@indra.ai/deva';
 import pkg from './package.json' with {type:'json'};
 const {agent, vars} = pkg.data;
 
-import {methods} from './methods/index.js';
-import {func} from './func/index.js';
-
 // set the __dirname
 import {dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';    
