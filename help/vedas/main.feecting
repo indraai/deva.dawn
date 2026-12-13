@@ -15,10 +15,11 @@ copyright: {{profile.copyright}}
 ::BEGIN:MENU
 ::begin:menu
 ## Book 1
-button[Book 1 Hymn 47]:#dawn help vedas/b1-47-dawn
+button[Book 1 Hymn 48]:#dawn help vedas/b1-48-dawn
 button[Book 1 Hymn 49]:#dawn help vedas/b1-49-dawn
 button[Book 1 Hymn 92]:#dawn help vedas/b1-92-dawn
-button[Book 1 Hymn 123]:#dawn help vedas/b1-124-dawn
+button[Book 1 Hymn 123]:#dawn help vedas/b1-123-dawn
+button[Book 1 Hymn 124]:#dawn help vedas/b1-124-dawn
 
 ## Book 4
 button[Book 4 Hymn 51]:#dawn help vedas/b4-51-dawn
