@@ -1,0 +1,22 @@
+::BEGIN:MAIN
+# HYMN CLXXII - Dawn
+
+talk: #dawn help vedas/main:buttons 
+
+p: WITH all thy beauty come: the kine approaching with full udders follow on thy path.
+
+p: Come with kind thoughts, most liberal, rousing the warrior's hymn of praise, with bounteous ones,
+
+p: As nourishers we tie the thread, and, liberal with our bounty, offer sacrifice.
+
+p: Dawn drives away her Sister's gloom, and, through her excellence, makes her retrace her path.
+
+link[Sacred Texts Book 7 HYMN LXXVIII]:https://sacred-texts.com/book/the-rig-veda/rig-veda-book-10-hymn-clxxii-dawn
+
+::begin:hidden
+#color = {{profile.color}}
+#bgcolor = {{profile.bgcolor}}
+#bg = {{profile.background}}
+copyright: {{profile.copyright}}
+::end:hidden
+::END:MAIN

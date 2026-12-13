@@ -1,0 +1,34 @@
+::BEGIN:MAIN
+# HYMN LXXVII Dawn.
+
+talk: #dawn help vedas/main:buttons 
+
+p: SHE hath shone brightly like a youthful woman, stirring to motion every living creature.
+Agni hath come to feed on mortal? fuel. She hath made light and chased away the darkness.
+
+p: Turned to this All, far-spreading, she hath risen and shone in brightness with white robes about her.
+
+p: She hath beamed forth lovely with golden colours, Mother of kine, Guide of the days she bringeth.
+
+p: Bearing the Gods’ own Eye, auspicious Lady, leading her Courser white and fair to look on,
+Distinguished by her bean-is Dawn shines apparent, come forth to all the world with wondrous treasure.
+
+p: Draw nigh with wealth and dawn away the foeman: prepare for us wide pasture free from danger.
+Drive away those who hate us, bring us riches: pour bounty, opulent Lady, on the singer.
+
+p: Send thy most excellent beams to shine and light us, giving us lengthened days, O Dawn, O Goddess,
+
+p: Granting us food, thou who hast all things precious, and bounty rich in chariots, kine, and horses.
+
+p: O Uṣas, nobly-born, Daughter of Heaven, whom the Vasisthas with their hymns make mighty,
+Bestow thou on us vast and glorious riches. Preserve us evermore, ye Gods, with blessings.
+
+link[Sacred Texts Book 7 HYMN LXXVII]:https://sacred-texts.com/book/the-rig-veda/rig-veda-book-7-hymn-lxxvit-dawn
+
+::begin:hidden
+#color = {{profile.color}}
+#bgcolor = {{profile.bgcolor}}
+#bg = {{profile.background}}
+copyright: {{profile.copyright}}
+::end:hidden
+::END:MAIN

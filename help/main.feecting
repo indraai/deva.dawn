@@ -5,9 +5,13 @@
 // Saturday, December 12, 2026 - 3:10:59 PM PST
 
 ::BEGIN:MAIN
+::begin:center
 img: {{profile.image}}
+::end:center
 
 # {{profile.name}}
+
+talk: #dawn help vedas/main:menu
 
 {{profile}}
 

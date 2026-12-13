@@ -1,0 +1,25 @@
+::BEGIN:MAIN
+# HYMN LXXVIII. Dawn.
+
+talk: #dawn help vedas/main:buttons 
+
+p: WE have beheld her earliest lights approaching: her many glories part, on high, asunder. On car sublime, refulgent, wending hither, O Uṣas, bring the Wealth that makes us happy.
+
+p: The fire well-kindIed sings aloud to greet her, and with their hymns the priests are chaming welcome. Uṣas approaches in her splendour, driving all evil darkness far away, the Goddess.
+
+p: Apparent eastward are those lights of Morning, sending out lustre, as they rise, around them. She hath brought forth Sun, sacrifice, and Agni, and far away hath fled detested darkness.
+
+p: Rich Daughter of the Sky, we all behold her, yea, all men look on Dawn as she is breaking. Her car that moves self-harnessed hath she mounted, the car drawn onward by her well-yoked horses.
+
+p: Inspired with loving thoughts this day to greet thee, we and our wealthy nobles have awakened.
+Show yourselves fruitful, Dawns, as ye are rising. Preserve us evermore, ye Gods, with blessings.
+
+link[Sacred Texts Book 7 HYMN LXXVIII]:https://sacred-texts.com/book/the-rig-veda/rig-veda-book-7-hymn-lxxviii-dawn
+
+::begin:hidden
+#color = {{profile.color}}
+#bgcolor = {{profile.bgcolor}}
+#bg = {{profile.background}}
+copyright: {{profile.copyright}}
+::end:hidden
+::END:MAIN

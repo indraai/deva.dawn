@@ -1,0 +1,51 @@
+::BEGIN:MAIN
+# Dawn Deva - Vedas
+
+talk: #dawn help vedas/main:menu
+
+::begin:hidden
+#color = {{profile.color}}
+#bgcolor = {{profile.bgcolor}}
+#bg = {{profile.background}}
+copyright: {{profile.copyright}}
+::end:hidden
+
+::END:MAIN
+
+::BEGIN:MENU
+::begin:menu
+## Book 1
+button[Book 1 Hymn 47]:#dawn help vedas/b1-47-dawn
+button[Book 1 Hymn 49]:#dawn help vedas/b1-49-dawn
+button[Book 1 Hymn 92]:#dawn help vedas/b1-92-dawn
+button[Book 1 Hymn 123]:#dawn help vedas/b1-124-dawn
+
+## Book 4
+button[Book 4 Hymn 51]:#dawn help vedas/b4-51-dawn
+button[Book 4 Hymn 52]:#dawn help vedas/b4-52-dawn
+
+## Book 5
+button[Book 5 Hymn 79]:#dawn help vedas/b5-79-dawn
+button[Book 5 Hymn 80]:#dawn help vedas/b5-80-dawn
+
+## Book 6
+button[Book 6 Hymn 64]:#dawn help vedas/b6-64-dawn
+button[Book 6 Hymn 65]:#dawn help vedas/b6-65-dawn
+
+## Book 7
+button[Book 7 Hymn 75]:#dawn help vedas/b7-75-dawn
+button[Book 7 Hymn 76]:#dawn help vedas/b7-76-dawn
+button[Book 7 Hymn 77]:#dawn help vedas/b7-77-dawn
+button[Book 7 Hymn 78]:#dawn help vedas/b7-78-dawn
+
+## Book 10
+button[Book 10 Hymn 172]:#dawn help vedas/b10-172-dawn
+::end:menu
+::END:MENU
+
+::BEGIN:BUTTONS
+::begin:buttons
+button[Help]: #dawn help
+button[Vedas]: #dawn help vedas/main
+::end:buttons
+::END:BUTTONS
