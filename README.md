@@ -1,4 +1,4 @@
-# 👗 Dawn Deva (Uṣas)
+# 🩷 Dawn Deva (Uṣas)
 
 [![npm](https://img.shields.io/npm/v/@indra.ai/deva.dawn)](https://www.npmjs.com/package/@indra.ai/deva.dawn) [![Tests](https://github.com/indraai/deva.dawn/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.dawn/actions/workflows/test.yml)
 
@@ -54,7 +54,7 @@ import DawnDeva from '@indra.ai/deva.dawn';
 When she wakes up, she says hello with her ready message and her license:
 
 ```
-👗 Dawn Deva Ready > VLA:13873437456648210835
+🩷 Dawn Deva Ready > VLA:13873437456648210835
 ```
 
 ## 🪪 Her license
@@ -69,7 +69,7 @@ const devas = {dawn: pkg.VLA}; // goes in features.license.devas
 
 ## 🌷 Made with love
 
-Dawn Deva was made for the Ladies of the Deva Core. 🤗👗🕉️🇺🇸
+Dawn Deva was made for the Ladies of the Deva Core. 🤗🩷🕉️🇺🇸
 
 ---
 
