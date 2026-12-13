@@ -17,7 +17,7 @@ She is named for Uṣas, the Dawn of the Vedas, the Daughter of Heaven, Spouse o
 
 - **💬 A friendly shell.** Talk to Dawn by her key, `#dawn`.
 - **📜 Her own hymns.** Sixteen hymns to Dawn from the Rig Veda are built right into her help, so you can read about her any time.
-- **🎨 Her own look.** Dawn has a warm sunrise palette, with deep brown on soft peach, plus her own avatar, emoji and background.
+- **🎨 Her own look.** Dawn has a warm sunrise palette, with rose on blush, plus her own avatar, emoji and background.
 - **🌸 A profile that's all her.** Her name, title, pronouns (She/Her) and style travel with her wherever she goes.
 
 ## 📜 The hymns to Dawn
