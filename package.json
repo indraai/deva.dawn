@@ -76,7 +76,7 @@
   },
   "eslintConfig": {
     "parserOptions": {
-      "ecmaVersion": 6
+      "ecmaVersion": "latest"
     }
   },
   "engines": {
