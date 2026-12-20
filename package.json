@@ -72,7 +72,7 @@
   },
   "homepage": "https://deva.world/devas/dawn",
   "dependencies": {
-    "@indra.ai/deva": "^1.68.18"
+    "@indra.ai/deva": "^1.68.38"
   },
   "eslintConfig": {
     "parserOptions": {
