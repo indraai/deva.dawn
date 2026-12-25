@@ -1,6 +1,6 @@
 # 🩷 Dawn Deva (Uṣas)
 
-[![npm](https://img.shields.io/npm/v/@indra.ai/deva.dawn)](https://www.npmjs.com/package/@indra.ai/deva.dawn) [![Tests](https://github.com/indraai/deva.dawn/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.dawn/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/@indra.ai/deva.dawn)](https://www.npmjs.com/package/@indra.ai/deva.dawn) [![Tests](https://github.com/indraai/deva.dawn/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.dawn/actions/workflows/test.yml) [![Publish](https://github.com/indraai/deva.dawn/actions/workflows/publish.yml/badge.svg)](https://github.com/indraai/deva.dawn/actions/workflows/publish.yml)
 
 > *"Creating light for all the world of life, the Dawn hath laid the darkness open as the cows their stall."*
 > Rig Veda, Book 1, Hymn 92
